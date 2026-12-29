@@ -82,6 +82,6 @@ I enjoy taking apart compiled software to understand its internal logic — espe
 ### GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Andrei3k1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2f81f7&icon_color=2f81f7&text_color=c9d1d9" alt="Andrei3k1 GitHub stats" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Andrei3k1&layout=compact&hide_border=true&bg_color=0d1117&title_color=2f81f7&text_color=c9d1d9" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Andrei3kl&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2f81f7&icon_color=2f81f7&text_color=c9d1d9" alt="Andrei3k1 GitHub stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Andrei3kl&layout=compact&hide_border=true&bg_color=0d1117&title_color=2f81f7&text_color=c9d1d9" alt="Top languages" />
 </div>
