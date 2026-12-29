@@ -12,15 +12,11 @@
 
 ### About Me
 
-```asm
-; Hi, I'm Andrei (Andrei3k)
-; I look past high-level abstractions to see what software actually does underneath.
-section .focus
-    db "x86-64 binary analysis & reverse engineering", 0
-    db "machine instructions, registers & calling conventions", 0
-    db "memory layouts & runtime program behavior", 0
-    db "tooling for binary processing & control-flow visualization", 0
-```
+Hi, I'm **Andrei** (`Andrei3k`). I look past high-level abstractions to understand what software is actually doing underneath.
+
+- **Reverse Engineering & Analysis** — x86-64 binary analysis, undocumented compiled software, and internal logic discovery
+- **Low-Level Systems** — machine instructions, registers, calling conventions, memory layouts, and runtime behavior
+- **Tooling** — automating repetitive analysis, fast binary processing, and turning complex control flow into clear, interactive visualizations
 
 I enjoy taking apart compiled software to understand its internal logic — especially when there is little or no documentation available. I build tools that automate repetitive analysis, process binary data quickly, and turn complex control-flow information into clear, interactive visualizations.
 
@@ -86,6 +82,6 @@ I enjoy taking apart compiled software to understand its internal logic — espe
 ### GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Andrei3k1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2f81f7&icon_color=2f81f7&text_color=c9d1d9" alt="Andrei3k1 GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andrei3k1&layout=compact&hide_border=true&bg_color=0d1117&title_color=2f81f7&text_color=c9d1d9" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=Andrei3k1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2f81f7&icon_color=2f81f7&text_color=c9d1d9" alt="Andrei3k1 GitHub stats" />
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Andrei3k1&layout=compact&hide_border=true&bg_color=0d1117&title_color=2f81f7&text_color=c9d1d9" alt="Top languages" />
 </div>
